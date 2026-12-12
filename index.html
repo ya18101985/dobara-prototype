@@ -36,6 +36,8 @@ button{cursor:pointer}
 .hr{display:flex;align-items:center;gap:22px;height:68px}
 .logo{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:700;letter-spacing:.01em;line-height:1}
 .logo i{font-style:normal;color:var(--acc)}
+.brand{display:flex;flex-direction:column;gap:3px}
+.tag{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:13.5px;color:var(--mut);letter-spacing:.02em;line-height:1;white-space:nowrap}
 .nav{display:flex;gap:4px}
 .nav button{background:none;border:0;padding:10px 14px;border-radius:999px;font-weight:600;color:var(--mut);min-height:40px}
 .nav button[aria-selected=true]{color:var(--ink);background:var(--soft)}
@@ -46,7 +48,7 @@ button{cursor:pointer}
 </style>
 <div class="ann">Pre-loved wedding &amp; festive wear, fit-checked before you buy · Prototype with sample data</div>
 <header class="hd"><div class="wrap hr">
-  <div class="logo">dob<i>a</i>ra</div>
+  <div class="brand"><div class="logo">dob<i>a</i>ra</div><div class="tag">Worn once. Loved twice.</div></div>
   <nav class="nav" role="tablist"><button role="tab" id="t-shop" aria-selected="true">Shop</button><button role="tab" id="t-sell" aria-selected="false">Sell</button></nav>
   <label class="srch"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" placeholder="Search lehengas, sarees, sherwanis" aria-label="Search"></label>
 </div></header>
